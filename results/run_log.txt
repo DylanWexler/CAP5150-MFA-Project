@@ -1,0 +1,206 @@
+SMS/Email  {'legit': 1.0, 'phish': 1.0, 'intercept': 1.0, 'fatigue': 0.0} [0s]
+Auth App   {'legit': 1.0, 'phish': 1.0, 'intercept': 0.0001, 'fatigue': 0.0} [1s]
+Push       {'legit': 1.0, 'phish': 1.0, 'intercept': 0.0, 'fatigue': 0.4006} [2s]
+FIDO2 Key  {'legit': 1.0, 'phish': 0.0, 'intercept': 0.0, 'fatigue': 0.0} [4s]
+Push+NM    {'legit': 1.0, 'phish': 1.0, 'intercept': 0.0, 'fatigue': 0.0053} [5s]
+done in 7 s
+{
+ "S": {
+  "SMS/Email": 0.25,
+  "Auth App": 0.6249875,
+  "Push": 0.5248625,
+  "FIDO2 Key": 0.9375,
+  "Push+NM": 0.6236875
+ },
+ "best": {
+  "Security-critical": "FIDO2 Key",
+  "Balanced": "FIDO2 Key",
+  "Convenience-first": "Push"
+ },
+ "crossover": {
+  "Auth App|SMS/Email": null,
+  "Auth App|Push": 0.29385836027034945,
+  "Auth App|FIDO2 Key": 0.11764290672093945,
+  "Push|SMS/Email": null,
+  "FIDO2 Key|SMS/Email": null,
+  "FIDO2 Key|Push": 0.16802063293372432
+ },
+ "pareto": [
+  "Auth App",
+  "Push",
+  "FIDO2 Key"
+ ],
+ "winner_alpha_ranges": {
+  "Push": [
+   0.0,
+   0.16
+  ],
+  "FIDO2 Key": [
+   0.17,
+   1.0
+  ]
+ }
+}
+{
+ "0.01": {
+  "S_push": 0.6010955187522011,
+  "best": {
+   "Security-critical": "FIDO2 Key",
+   "Balanced": "FIDO2 Key",
+   "Convenience-first": "Push"
+  },
+  "pareto": [
+   "Auth App",
+   "Push",
+   "FIDO2 Key"
+  ]
+ },
+ "0.02": {
+  "S_push": 0.5792682017218866,
+  "best": {
+   "Security-critical": "FIDO2 Key",
+   "Balanced": "FIDO2 Key",
+   "Convenience-first": "Push"
+  },
+  "pareto": [
+   "Auth App",
+   "Push",
+   "FIDO2 Key"
+  ]
+ },
+ "0.05": {
+  "S_push": 0.5246842348095947,
+  "best": {
+   "Security-critical": "FIDO2 Key",
+   "Balanced": "FIDO2 Key",
+   "Convenience-first": "Push"
+  },
+  "pareto": [
+   "Auth App",
+   "Push",
+   "FIDO2 Key"
+  ]
+ },
+ "0.1": {
+  "S_push": 0.462169610025,
+  "best": {
+   "Security-critical": "FIDO2 Key",
+   "Balanced": "FIDO2 Key",
+   "Convenience-first": "Push"
+  },
+  "pareto": [
+   "Auth App",
+   "Push",
+   "FIDO2 Key"
+  ]
+ },
+ "0.2": {
+  "S_push": 0.4018435456,
+  "best": {
+   "Security-critical": "FIDO2 Key",
+   "Balanced": "FIDO2 Key",
+   "Convenience-first": "Push"
+  },
+  "pareto": [
+   "Auth App",
+   "Push",
+   "FIDO2 Key"
+  ]
+ }
+}
+{
+ "uniform": {
+  "S": {
+   "SMS/Email": 0.25,
+   "Auth App": 0.6249875,
+   "Push": 0.5248625,
+   "FIDO2 Key": 0.9375
+  },
+  "order": [
+   "FIDO2 Key",
+   "Auth App",
+   "Push",
+   "SMS/Email"
+  ]
+ },
+ "phishing-heavy": {
+  "S": {
+   "SMS/Email": 0.19999999999999996,
+   "Auth App": 0.49998999999999993,
+   "Push": 0.41989,
+   "FIDO2 Key": 0.95
+  },
+  "order": [
+   "FIDO2 Key",
+   "Auth App",
+   "Push",
+   "SMS/Email"
+  ]
+ },
+ "recovery-heavy": {
+  "S": {
+   "SMS/Email": 0.19999999999999996,
+   "Auth App": 0.59999,
+   "Push": 0.51989,
+   "FIDO2 Key": 0.9
+  },
+  "order": [
+   "FIDO2 Key",
+   "Auth App",
+   "Push",
+   "SMS/Email"
+  ]
+ }
+}
+{
+ "SMS/Email": {
+  "F_d": 1.0,
+  "F_s": 0.25,
+  "U": 0.375,
+  "UAC": 3,
+  "TR": 6,
+  "DD": 1,
+  "ES": 3,
+  "DEP": 2
+ },
+ "Auth App": {
+  "F_d": 0.667,
+  "F_s": 0.25,
+  "U": 0.542,
+  "UAC": 3,
+  "TR": 6,
+  "DD": 0,
+  "ES": 4,
+  "DEP": 1
+ },
+ "Push": {
+  "F_d": 0.333,
+  "F_s": 0.5,
+  "U": 0.583,
+  "UAC": 2,
+  "TR": 0,
+  "DD": 1,
+  "ES": 4,
+  "DEP": 2
+ },
+ "FIDO2 Key": {
+  "F_d": 0.0,
+  "F_s": 1.0,
+  "U": 0.5,
+  "UAC": 2,
+  "TR": 0,
+  "DD": 0,
+  "ES": 5,
+  "DEP": 3
+ },
+ "Push+NM": {
+  "F_d": 0.333,
+  "F_s": 0.5,
+  "U": 0.583,
+  "UAC": 2,
+  "TR": 0,
+  "DD": 1,
+  "ES": 4,
+  "DEP": 2
+ }
+}
