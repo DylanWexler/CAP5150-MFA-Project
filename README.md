@@ -7,7 +7,7 @@ model, and a risk-weighted selection model.
 ```
 pip install -r requirements.txt
 python tests/test_mechanisms.py     # RFC 4226/6238 vectors, FIDO2 origin checks, lock-out
-python run_all.py                   # regenerates ../tables/*.tex, ../images/*.pdf, results/results.json
+python run_all.py                   # regenerates tables/*.tex, images/*.pdf, results/results.json
 ```
 
 * Seed: `20261121` (set in `run_all.py`). Runtime is a few seconds.
