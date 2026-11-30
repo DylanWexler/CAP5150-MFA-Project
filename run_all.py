@@ -18,8 +18,8 @@ from mfa_eval.mechanisms import MECHANISMS, VARIANTS
 SEED, N_LEGIT, N_PHISH, N_INTERCEPT, N_FATIGUE = 20261121, 2000, 2000, 20000, 20000
 K_BASE, P_BASE = 10, 0.05
 ROOT = pathlib.Path(__file__).resolve().parent
-IMG = ROOT.parent / "images"; RES = ROOT / "results"
-TAB = ROOT.parent / "tables"
+IMG = ROOT / "images"; RES = ROOT / "results"
+TAB = ROOT / "tables"
 IMG.mkdir(exist_ok=True); RES.mkdir(exist_ok=True); TAB.mkdir(exist_ok=True)
 plt.rcParams.update({"font.family": "serif", "font.size": 8, "pdf.fonttype": 42,
                      "axes.spines.top": False, "axes.spines.right": False})
